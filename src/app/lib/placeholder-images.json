@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "branding-logo",
+      "description": "VoucherVault Elegant Logo",
+      "imageUrl": "https://picsum.photos/seed/vault1/400/400",
+      "imageHint": "gold vault"
+    },
+    {
+      "id": "dashboard-hero",
+      "description": "Financial Management Illustration",
+      "imageUrl": "https://picsum.photos/seed/data/1200/600",
+      "imageHint": "data analysis"
+    }
+  ]
+}
